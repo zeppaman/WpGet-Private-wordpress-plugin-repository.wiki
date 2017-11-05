@@ -8,7 +8,7 @@ In order to run project locally, you have to follow these steps:
 * clone solution
 * Backend
     * open src folder with Visual Studio Code. 
-    * restore composer dependencies
+    * restore composer dependencies with *composer install*
     * Run php from the root. This will run the php application.
 * Frontend
     * open src-ui folder with Visual Studio Code. 
