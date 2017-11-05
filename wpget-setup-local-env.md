@@ -27,6 +27,7 @@ In order to run project locally, you have to follow these steps:
 * mysql or other db
 * php.ini:
     * extension=php_mbstring.dll
+    * extension=php_pdo_mysql.dll (or other PDO if you preferr othet db than mysql)
     * set timezone, i.e. date.timezone ="Europe/Rome"
 
 
