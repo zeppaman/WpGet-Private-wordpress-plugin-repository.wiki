@@ -25,3 +25,8 @@ In order to run project locally, you have to follow these steps:
 * node installed
 * php 5.6+
 * mysql or other db
+
+#Visual Studio Code Packages
+* bmewburn.vscode-intelephense-client
+* brapifra.phpserver
+
