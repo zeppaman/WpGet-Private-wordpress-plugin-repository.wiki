@@ -1,0 +1,27 @@
+WpGet is composed from two components:
+* Backend
+* Front-end
+
+Backend is a slim framework based php application, while frontend is an angular2 application based on primeNG ui framework.
+In order to run project locally, you have to follow these steps:
+
+* clone solution
+* Backend
+    * open src folder with Visual Studio Code. 
+    * restore composer dependencies
+    * Run php from the root. This will run the php application.
+* Frontend
+    * open src-ui folder with Visual Studio Code. 
+    * From integrated command line or a regular shell, run npm install
+    * From integrated command line or a regular shell, run ng serve to startup application and watch changes
+* Database
+    * project is configured to startup over a MySQL database with username\name\password equal to WpGet. Just recreate this locally to startup as-is, or change configuration.
+
+
+
+## Prerequisites
+
+* composer installed
+* node installed
+* php 5.6+
+* mysql or other db
