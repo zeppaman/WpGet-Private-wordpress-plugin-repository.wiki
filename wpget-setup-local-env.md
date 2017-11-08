@@ -1,3 +1,14 @@
+##Repository folders
+* logs: logs files (git ignored)
+* src: php backend source
+* src-ui: angular 2 based front end application
+* web
+   * catalog: rest api for plugin managment and publishing
+   * api: rest api for frontend and integration
+   * auth: api for authentication
+   * ui: dist folder for front-end application (git ignored).
+* vendor: composer vendor folder (git ignored)
+
 WpGet is composed from two components:
 * Backend
 * Front-end
