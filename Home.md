@@ -11,4 +11,5 @@ Dev: extend and contribute
 * [PUBLIC API](wget-api-public)
 * [PRIVATE API](wget-api-private)
 * [Build&Deploy](Build-&-Deploy-WPGET)
+* [Extend](extend-wpget)
 
