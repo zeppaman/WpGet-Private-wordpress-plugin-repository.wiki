@@ -32,4 +32,4 @@ where each field is based on convention:
 
 > fieldname => type
 
-For type enumeration see eloquent type mapping
+For type enumeration see eloquent type mapping. In fact, wpget use eloquent migration and types are mapped on eloquent column generation function (longText,text,smallInteger). See the [full list](https://laravel.com/docs/5.5/migrations#creating-columns)
